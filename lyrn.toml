@@ -10,12 +10,12 @@ accent = "#6E7079"
 mark = "placeholder"
 
 [template]
-version = "2.25.0"
+version = "2.26.0"
 # Where the files came from - `lyrn` for a built-in form, `owner/repo@tag` for
 # a template from GitHub - and at which revision: lyrn's version, or the commit
 # whose CI passed.
 source = "lyrn"
-revision = "2.25.0"
+revision = "2.26.0"
 standard = "2026.12"
 # The add-ons it was generated with: the standard's files carry sections of
 # them, and `lyrn upgrade` renders the standard with the same ones.

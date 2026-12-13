@@ -23,16 +23,16 @@ jobs:
       - name: Install lyrn
         if: runner.os != 'Windows'
         run: |
-          curl -fsSL https://raw.githubusercontent.com/lacodda/lyrn/v2.25.0/tools/install.sh | LYRN_VERSION=v2.25.0 sh
+          curl -fsSL https://raw.githubusercontent.com/lacodda/lyrn/v2.26.0/tools/install.sh | LYRN_VERSION=v2.26.0 sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Install lyrn
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          $env:LYRN_VERSION = "v2.25.0"
+          $env:LYRN_VERSION = "v2.26.0"
           $env:LYRN_INSTALL_DIR = Join-Path $env:RUNNER_TEMP "lyrn"
           $env:LYRN_NO_PATH = "1"
-          irm https://raw.githubusercontent.com/lacodda/lyrn/v2.25.0/tools/install.ps1 | iex
+          irm https://raw.githubusercontent.com/lacodda/lyrn/v2.26.0/tools/install.ps1 | iex
           Add-Content $env:GITHUB_PATH $env:LYRN_INSTALL_DIR
       - name: Check the shopfronts
         run: lyrn check
