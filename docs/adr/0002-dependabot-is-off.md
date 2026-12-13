@@ -1,7 +1,7 @@
 # ADR 0002: Dependabot is off on purpose
 
 - Status: accepted
-- Date: 2026-12-12
+- Date: 2026-12-13
 
 ## Context
 
